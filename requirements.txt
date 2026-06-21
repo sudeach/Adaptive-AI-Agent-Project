@@ -1,0 +1,2 @@
+pytest>=7.0
+anthropic>=0.40.0   # only needed if USE_REAL_LLM=1
